@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BUG REPORT — a point-and-click game that filed a complaint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="800"></canvas>
+  <div id="hotspot-label" class="hidden"></div>
+  <div id="hud">
+    <div id="dialogue" class="hidden">
+      <div id="speaker"></div>
+      <div id="line"></div>
+      <div id="continue-hint">click to continue &#9656;</div>
+    </div>
+    <div id="inventory">
+      <div id="inventory-title">JUNO'S QA KIT</div>
+      <div id="slots"></div>
+    </div>
+  </div>
+  <div id="title-card">
+    <div id="game-title">BUG REPORT</div>
+    <div id="game-subtitle">the point-and-click game that filed a complaint against you</div>
+    <div id="game-start">You are Juno, QA intern, first day inside Pixelworks. The game you are testing has filed a bug report &mdash; about the player. Click anywhere to clock in.</div>
+  </div>
+  <div id="win-card" class="hidden">
+    <div id="win-title">YOU ESCAPED THE BUG REPORT</div>
+    <div id="win-line">Bort has closed your ticket as WONTFIX &mdash; because you fixed it.</div>
+    <div id="win-stats"></div>
+    <button id="play-again" type="button">Test it again</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
